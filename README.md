@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=700&lines=Hey+there%2C+I'm+Harsh+%F0%9F%91%8B;CSE+%40+BIT+Mesra+%7C+Class+of+2027;I+build+real-time+systems+%26+REST+APIs+%E2%9A%A1;ICPC+Asia+West+Regionalist+2025+%F0%9F%8F%86;LeetCode+Knight+(2012)+%7C+3000%2B+problems+solved;Ex-SDE+Intern+%40+BYNK+AI+%26+Earny.in" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=700&lines=Hey+there%2C+I'm+Harsh+%F0%9F%91%8B;CSE+%40+BIT+Mesra+%7C+Class+of+2027;I+build+real-time+systems+%26+REST+APIs+%E2%9A%A1;ICPC+Asia+West+Regionalist+2025,2026+%F0%9F%8F%86;LeetCode+Knight+(2012)+%7C+3000%2B+problems+solved;Ex-SDE+Intern+%40+BYNK+AI+%26+Earny.in" />
   </a>
 </p>
 
