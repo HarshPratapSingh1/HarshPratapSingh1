@@ -34,7 +34,7 @@ const harsh = {
   currently:   "Building full-stack products — real-time systems & REST APIs",
   experience:  ["SDE Intern @ BYNK AI (2026)", "SDE Intern @ Earny.in (2025)"],
   languages:   ["Java", "JavaScript", "Python"],
-  cp:          { leetcode: "Knight · 2012", codeforces: "Specialist · 1427", solved: "2900+" },
+  cp:          { leetcode: "Knight · 2012", codeforces: "Specialist · 1427", solved: "3000+" },
   coursework:  ["DSA", "Operating Systems", "Computer Networks", "DBMS", "OOP"],
   motto:       "Consistency beats intensity — one step at a time, every day.",
 };
